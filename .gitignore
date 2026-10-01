@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+*.ome.tiff
+*.ome.tif
+*.report.json
+.DS_Store
